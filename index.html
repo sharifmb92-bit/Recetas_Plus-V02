@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú 4x4 - Bus Menorca Edition</title>
+    
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="https://via.placeholder.com/192/2c3e50/ffffff?text=4x4">
+    
+    <style>
+        :root {
+            --gris-oscuro: #2c3e50;
+            --gris-medio: #7f8c8d;
+            --gris-claro: #ecf0f1;
+            --gris-plomo: #34495e;
+            --bg-body: #f4f4f6;
+            --cero: #3498db; --baja: #27ae60; --media: #f39c12; --alta: #e74c3c;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: #333;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        header {
+            background-color: var(--gris-oscuro);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--gris-medio);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container { max-width: 1200px; margin: 10px auto; padding: 0 15px; }
+
+        .config-banner {
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 0.8rem;
+            border: 1px solid #ddd;
+            text-align: center;
+            color: var(--gris-medio);
+        }
+
+        h2 { 
+            color: var(--gris-plomo); 
+            border-left: 5px solid var(--gris-medio); 
+            padding-left: 10px; 
+            margin: 25px 0 10px;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        .grid-mes { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 12px; 
+        }
+
+        .dia-card { 
+            background: white; 
+            padding: 12px; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border-top: 3px solid var(--gris-medio);
+        }
+
+        .dia-num { font-weight: bold; color: var(--gris-oscuro); display: block; margin-bottom: 8px; border-bottom: 1px solid #eee; padding-bottom: 4px;}
+
+        .dot { height: 9px; width: 9px; border-radius: 50%; display: inline-block; margin-right: 8px; }
+
+        details {
+            margin-bottom: 6px;
+            padding: 8px;
+            background: #fafafa;
+            border-radius: 6px;
+            cursor: pointer;
+            border: 1px solid #f0f0f0;
+        }
+
+        summary {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--gris-plomo);
+        }
+
+        summary::-webkit-details-marker { display: none; }
+
+        .meal-label {
+            display: block;
+            font-size: 0.6rem;
+            color: var(--gris-medio);
+            text-transform: uppercase;
+        }
+
+        .ing-list {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed #ccc;
+            font-size: 0.8rem;
+            color: #666;
+            line-height: 1.3;
+        }
+
+        footer { text-align: center; padding: 30px; color: #bbb; font-size: 0.75rem; }
+
+        @media (max-width: 600px) { .grid-mes { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MENÚ 4x4</h1>
+    <p>30 Días | 60 Platos | 0% Cerdo</p>
+</header>
+
+<div class="container">
+    <section class="config-banner">
+        Toca cada plato para ver ingredientes. Despensa básica siempre activa.
+    </section>
+
+    <h2>Semana A: Tradición</h2>
+    <div class="grid-mes">
+        <div class="dia-card"><span class="dia-num">Día 1</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Lentejas con verduras</div></summary><div class="ing-list">Lentejas bote, zanahoria, cebolla, pimentón.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Burritos de pavo</div></summary><div class="ing-list">Tortillas pavo, aguacate, queso crema.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 2</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Pollo asado</div></summary><div class="ing-list">Muslos pollo, patatas, romero.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Cena</span>Crema de calabaza</div></summary><div class="ing-list">Calabaza, puerro, patata.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 3</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Espaguetis Boloñesa</div></summary><div class="ing-list">Pasta, ternera picada, tomate frito.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Quesadillas</div></summary><div class="ing-list">Tortillas, queso, champiñones.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 4</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Ternera con puré</div></summary><div class="ing-list">Filetes ternera, patatas para puré.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Ensalada garbanzos</div></summary><div class="ing-list">Garbanzos bote, atún, tomate, aceitunas.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 5</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Bacalao con tomate</div></summary><div class="ing-list">Lomos bacalao, pimientos rojos, tomate.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Sándwich pavo/queso</div></summary><div class="ing-list">Pan molde, pavo, queso lonchas.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 6</span>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Comida</span>Arroz al Horno</div></summary><div class="ing-list">Arroz, caldo, garbanzos, ajos, tomate.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Cena</span>Pizza BBQ Pollo</div></summary><div class="ing-list">Masa casera, pollo asado, salsa BBQ, mozzarella.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 7</span>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Comida</span>Albóndigas ternera</div></summary><div class="ing-list">Carne picada ternera, guisantes, zanahoria.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Cena</span>Tortilla patatas</div></summary><div class="ing-list">Patatas, huevos, cebolla.</div></details>
+        </div>
+    </div>
+
+    <h2>Semana B: Variedad</h2>
+    <div class="grid-mes">
+        <div class="dia-card"><span class="dia-num">Día 8</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Garbanzos espinacas</div></summary><div class="ing-list">Bote garbanzos, espinacas frescas, ajo.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Cena</span>Crema calabacín</div></summary><div class="ing-list">Calabacín, cebolla, quesitos.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 9</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Pollo a la naranja</div></summary><div class="ing-list">Muslos, zumo naranja natural.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Hummus con pita</div></summary><div class="ing-list">Hummus, pan pita, bastones zanahoria.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 10</span>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Comida</span>Lasaña de pavo</div></summary><div class="ing-list">Pasta lasaña, pavo picado, bechamel.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Gazpacho / Crema</div></summary><div class="ing-list">Tomates, pepino, pimiento, aceite.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 11</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Ternera con arroz</div></summary><div class="ing-list">Filetes ternera, arroz blanco.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Ensalada pasta</div></summary><div class="ing-list">Pasta espirales, atún, maíz, tomate.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 12</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Wok langostinos</div></summary><div class="ing-list">Fideos, langostinos, verduras mixtas.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Cena</span>Revuelto de setas</div></summary><div class="ing-list">Huevos, champiñones o setas, ajo.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 13</span>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Comida</span>Nuggets Caseros</div></summary><div class="ing-list">Pechuga pollo, cornflakes machacados, huevo.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Cena</span>Pizza de Ternera</div></summary><div class="ing-list">Masa casera, carne picada ternera, cebolla.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 14</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Salmón al horno</div></summary><div class="ing-list">Lomo salmón, patatas panadera.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Tabulé rápido</div></summary><div class="ing-list">Cuscús, tomate, perejil, pepino.</div></details>
+        </div>
+    </div>
+
+    <h2>Semana C: Internacional</h2>
+    <div class="grid-mes">
+        <div class="dia-card"><span class="dia-num">Día 15</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Estofado Ternera</div></summary><div class="ing-list">Ternera trozos, patatas, zanahoria, caldo.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Cena</span>Crema Lenteja Roja</div></summary><div class="ing-list">Lenteja roja (rápida), comino, cebolla.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 16</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Pollo al curry</div></summary><div class="ing-list">Pechuga pollo, leche coco o nata, arroz.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Tostas aguacate</div></summary><div class="ing-list">Pan integral, aguacate, pavo lonchas.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 17</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Alubias acelgas</div></summary><div class="ing-list">Bote alubias, acelgas bote o frescas.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Cena</span>Huevos rellenos</div></summary><div class="ing-list">Huevos cocidos, atún, mayonesa.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 18</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Hamburguesa plato</div></summary><div class="ing-list">Carne picada ternera, queso, lechuga.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Cena</span>Crema zanahoria</div></summary><div class="ing-list">Zanahoria, patata, puerro.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 19</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Marmitako Salmón</div></summary><div class="ing-list">Salmón, patatas, cebolla, pimiento.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Cena</span>Fajitas pollo</div></summary><div class="ing-list">Tortillas, tiras pollo, pimientos cebolla.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 20</span>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Comida</span>Pechugas rellenas</div></summary><div class="ing-list">Pollo, queso, espinacas.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Cena</span>Pizza 4 Quesos</div></summary><div class="ing-list">Masa casera, mozzarella, azul, cheddar, gouda.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 21</span>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Comida</span>Risotto de setas</div></summary><div class="ing-list">Arroz, setas mixtas, queso parmesano.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Cena</span>Shakshuka</div></summary><div class="ing-list">Huevos, tomate frito, especias, pan.</div></details>
+        </div>
+    </div>
+
+    <h2>Semana D: Especiales</h2>
+    <div class="grid-mes">
+        <div class="dia-card"><span class="dia-num">Día 22</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Bacalao Vizcaína</div></summary><div class="ing-list">Lomos bacalao, cebolla roja, pimiento.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Cena</span>Crema guisantes</div></summary><div class="ing-list">Guisantes congelados, caldo, patata.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 23</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Pollo al ajillo</div></summary><div class="ing-list">Pollo troceado, ajos, vino blanco.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Sándwich Club</div></summary><div class="ing-list">Pan molde, pavo, huevo, lechuga, queso.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 24</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Merluza Romana</div></summary><div class="ing-list">Lomos merluza, harina, huevo.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Cena</span>Puré patata/puerro</div></summary><div class="ing-list">Patatas, puerro, leche o mantequilla.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 25</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Macarrones Atún</div></summary><div class="ing-list">Macarrones, atún, tomate, aceitunas.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Cena</span>Crepes salados</div></summary><div class="ing-list">Masa crepes, queso, champiñones.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 26</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Ternera setas</div></summary><div class="ing-list">Filetes ternera, setas, ajo.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Ensalada lenteja</div></summary><div class="ing-list">Lentejas bote, pimiento, cebolla.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 27</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Chili Ternera</div></summary><div class="ing-list">Carne picada ternera, frijoles bote, arroz.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Cena</span>Pizza de Atún</div></summary><div class="ing-list">Masa casera, atún, cebolla, mozzarella.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 28</span>
+            <details><summary><span class="dot" style="background-color: var(--alta);"></span><div><span class="meal-label">Comida</span>Falafel casero</div></summary><div class="ing-list">Garbanzos secos, cilantro, comino.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Cena</span>Brochetas pavo</div></summary><div class="ing-list">Dados pavo, piña natural o bote.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 29</span>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Comida</span>Pavo Chilindrón</div></summary><div class="ing-list">Dados pavo, pimientos, tomate frito.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--cero);"></span><div><span class="meal-label">Cena</span>Wrap de salmón</div></summary><div class="ing-list">Tortilla, salmón ahumado, queso crema.</div></details>
+        </div>
+        <div class="dia-card"><span class="dia-num">Día 30</span>
+            <details><summary><span class="dot" style="background-color: var(--baja);"></span><div><span class="meal-label">Comida</span>Arroz verduras</div></summary><div class="ing-list">Arroz, judías verdes, zanahoria, caldo.</div></details>
+            <details><summary><span class="dot" style="background-color: var(--media);"></span><div><span class="meal-label">Cena</span>Tortilla francesa</div></summary><div class="ing-list">Huevos, espárragos trigueros.</div></details>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Menú 4x4 | Gray System Interactive
+</footer>
+
+</body>
+</html>
